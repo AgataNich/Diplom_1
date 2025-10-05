@@ -1,0 +1,77 @@
+# =========================
+# Python / Virtualenv
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+
+# =========================
+# IDE / Editor
+# =========================
+.idea/
+.vscode/
+.DS_Store
+
+# =========================
+# Testing / Coverage
+# =========================
+.coverage
+coverage.xml
+.cache/
+.pytest_cache/
+.tox/
+nosetests.xml
+junit*.xml
+# htmlcov/ — оставляем, чтобы отчет html покрытие попадал в репозиторий
+
+# =========================
+# Logs / Debug
+# =========================
+*.log
+*.out
+*.err
+
+# =========================
+# Distribution / Packaging
+# =========================
+build/
+dist/
+develop-eggs/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+MANIFEST
+
+# =========================
+# Environments / Secrets
+# =========================
+.env
+.env.*
+*.secret
+*.key
+*.pem
+
+# =========================
+# Jupyter / notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS / Misc
+# =========================
+Thumbs.db
+desktop.ini
+
+# =========================
+# Project-specific (optional)
+# =========================
+reports/
+tmp/
